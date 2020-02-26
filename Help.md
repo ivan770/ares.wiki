@@ -11,7 +11,6 @@
 * There might be troubles while using snap package. You can try using binary from project repository.
 
 ## Invalid encryption key
-* Verify, that your key is exactly 16 characters long.
 * If you are decrypting file, check that the key you are using is correct.
 
 ## Invalid file format
