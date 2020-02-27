@@ -1,6 +1,6 @@
 # Error descriptions
 
-## Error while writing ... data to ...
+## Error while writing ... data
 * Check that you are not trying to use directory as destination (you can create file inside directory).
 * Your user might have insufficient permissions to use destination.
 * There might be troubles while using snap package. You can try using binary from project repository.
@@ -16,3 +16,6 @@
 ## Invalid file format
 * You can only decrypt files, that were encrypted in ares.
 * Your source file might be corrupted.
+
+## IO error
+* There was an error while ares tried to interact with you. Check your OS, terminal settings
