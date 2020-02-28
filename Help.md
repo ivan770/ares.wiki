@@ -12,6 +12,7 @@
 
 ## Invalid encryption key
 * If you are decrypting file, check that the key you are using is correct.
+* HMAC signature validation failed. Your file might have been edited while in transit.
 
 ## Invalid file format
 * You can only decrypt files, that were encrypted in ares.
