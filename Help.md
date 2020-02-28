@@ -13,6 +13,7 @@
 ## Invalid encryption key
 * If you are decrypting file, check that the key you are using is correct.
 * HMAC signature validation failed. Your file might have been edited while in transit.
+> You can add `-i` flag to ignore signature check. **This may lead to file validity issues**.
 
 ## Invalid file format
 * You can only decrypt files, that were encrypted in ares.
